@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Douanla Jakie Elma | My Portfolio</title>
+
+    <!-- Elegant fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <style>
+        /* GENERAL STYLING */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #F5E9DC;
+            color: #21191B;
+            font-family: 'Cormorant Garamond', serif;
+            line-height: 1.7;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background-color: #701F39;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 {
+            color: #F7DDE3;
+            font-family: 'Great Vibes', cursive;
+            font-size: 30px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 22px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #FFF0E8;
+            font-size: 17px;
+        }
+
+        nav ul li a:hover {
+            color: #E9B8C7;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #F2DCE0;
+        }
+
+        .hero .welcome {
+            color: #701F39;
+            letter-spacing: 4px;
+            font-size: 15px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            color: #701F39;
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(45px, 8vw, 85px);
+            font-weight: normal;
+            margin: 15px 0;
+        }
+
+        .hero h3 {
+            font-size: 25px;
+            font-style: italic;
+            font-weight: normal;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin: 15px 0 25px;
+        }
+
+        .hero a {
+            text-decoration: none;
+            background-color: #701F39;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .hero a:hover {
+            background-color: #21191B;
+        }
+
+        /* GENERAL SECTIONS */
+        section {
+            padding: 75px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Great Vibes', cursive;
+            font-size: 50px;
+            color: #701F39;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        /* ABOUT ME */
+        .about {
+            background-color: #F5E9DC;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 21px;
+        }
+
+        .about strong {
+            color: #701F39;
+        }
+
+        /* INTERESTS */
+        .interests {
+            background-color: #F2DCE0;
+            text-align: center;
+        }
+
+        .interest-card {
+            background-color: #FFF9F4;
+            border: 1px solid #D9B8B5;
+            border-radius: 15px;
+            padding: 30px;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        .interest-card h3 {
+            color: #701F39;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .interest-card p {
+            font-size: 19px;
+        }
+
+        /* FAVOURITE NOVEL */
+        .favourite {
+            background-color: #701F39;
+            color: #FFF0E8;
+            text-align: center;
+        }
+
+        .favourite .section-title {
+            color: #F3D3DA;
+        }
+
+        .book {
+            background-color: #F5E9DC;
+            color: #21191B;
+            padding: 35px;
+            max-width: 650px;
+            margin: auto;
+            border-radius: 15px;
+        }
+
+        .book h3 {
+            color: #701F39;
+            font-size: 29px;
+            font-style: italic;
+            margin: 15px 0;
+        }
+
+        .book p {
+            font-size: 19px;
+        }
+
+        .book .book-icon {
+            font-size: 50px;
+        }
+
+        /* EDUCATION */
+        .education {
+            background-color: #F5E9DC;
+            text-align: center;
+        }
+
+        .education p {
+            font-size: 21px;
+        }
+
+        .school {
+            color: #701F39;
+            font-weight: bold;
+        }
+
+        /* CONTACT */
+        .contact {
+            background-color: #F2DCE0;
+            text-align: center;
+        }
+
+        .contact p {
+            font-size: 21px;
+        }
+
+        .contact a {
+            color: #701F39;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #21191B;
+            color: #F5E9DC;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer h3 {
+            color: #E9B8C7;
+            font-family: 'Great Vibes', cursive;
+            font-size: 30px;
+            font-weight: normal;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+        @media (max-width: 600px) {
+            nav {
+                justify-content: center;
+                gap: 10px;
+            }
+
+            nav ul {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav ul li a {
+                font-size: 15px;
+            }
+
+            section {
+                padding: 55px 6%;
+            }
+
+            .section-title {
+                font-size: 42px;
+            }
+
+            .hero {
+                min-height: 70vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <h2>Elma's Portfolio</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#interests">Interests</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <header class="hero" id="home">
+
+        <p class="welcome">Welcome to my personal portfolio</p>
+
+        <h1>Douanla Jakie Elma</h1>
+
+        <h3>A Student, a Dreamer and a Lover of Books</h3>
+
+        <p>
+            "Lost in stories, inspired by words,
+            and always dreaming beyond the pages."
+        </p>
+
+        <a href="#about">Discover My World</a>
+
+    </header>
+
+    <!-- ABOUT ME SECTION -->
+    <section class="about" id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            Hello! My name is <strong>Douanla Jakie Elma</strong>.
+            I am a 19-year-old student with a passion for learning,
+            discovering new things and exploring different worlds
+            through books.
+
+            I consider myself a curious and imaginative person
+            who enjoys spending time doing things that make me happy.
+            One of my greatest interests is reading novels,
+            because every story allows me to experience new
+            adventures and emotions.
+        </p>
+
+    </section>
+
+    <!-- MY INTERESTS SECTION -->
+    <section class="interests" id="interests">
+
+        <h2 class="section-title">My Hobbies & Interests</h2>
+
+        <div class="interest-card">
+
+            <h3>Reading Novels</h3>
+
+            <p>
+                Reading is one of my favourite hobbies.
+                I particularly enjoy reading romantic and
+                billionaire-themed novels on NovelUp.
+
+                I love how novels take me into different worlds,
+                introduce me to interesting characters and
+                keep me entertained.
+            </p>
+
+        </div>
+
+        <div class="interest-card">
+
+            <h3>Discovering New Stories</h3>
+
+            <p>
+                I enjoy discovering new books, exploring
+                different storylines and learning lessons
+                from the experiences of fictional characters.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- MY FAVOURITE NOVEL SECTION -->
+    <section class="favourite">
+
+        <h2 class="section-title">My Favourite Novel</h2>
+
+        <div class="book">
+
+            <div class="book-icon">📖</div>
+
+            <h3>The Billionaire's Perfectly Hidden Marriage</h3>
+
+            <p>
+                This is my favourite novel on NovelUp.
+                I enjoy reading it because I love romantic
+                stories filled with interesting characters,
+                emotions and unexpected twists.
+
+                It is one of the stories that makes reading
+                such an enjoyable experience for me.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="education" id="education">
+
+        <h2 class="section-title">My Education</h2>
+
+        <p>
+            I am currently a student at
+            <span class="school">HITMS Limbe</span>.
+        </p>
+
+        <p>
+            My educational journey is an important part
+            of my personal growth. I look forward to
+            gaining knowledge, developing my skills
+            and building a bright future.
+        </p>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Get In Touch</h2>
+
+        <p>
+            Thank you for taking the time to visit my portfolio!
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:jakieelma93@yourdomain.com">
+                @jakieelma93.com
+            </a>
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>With love, Elma ♡</h3>
+
+        <p>
+            &copy; 2026 Douanla Jakie Elma.
+            All Rights Reserved.
+        </p>
+
+        <p>My little world, one page at a time.</p>
+
+    </footer>
+
+</body>
+</html>
